@@ -1,0 +1,11 @@
+================================================================================
+STOCK PRICE PREDICTION REGRESSION - RESULTS SUMMARY
+================================================================================
+
+Best Model: Linear Regression
+RMSE Score: 3.4629
+
+All Models Comparison:
+            Model    RMSE    MAE     R²
+    Random Forest 13.6266 4.1402 0.9820
+Linear Regression  3.4629 1.4733 0.9988
